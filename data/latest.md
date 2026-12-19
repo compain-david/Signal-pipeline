@@ -1,4 +1,4 @@
-# Signal snapshot — 2026-12-18
+# Signal snapshot — 2026-12-19
 
 **v2.0 — instrument qui gouverne : `gate_new`**
 
@@ -9,7 +9,7 @@
 | `ladder_shadow` | ombre | ombre indefinie - mise a jour de strategie non signee |
 | `evidence_gate` | ombre | ombre par construction - portee, pas decision |
 
-Generated 2026-12-18T11:41:09.964917+00:00 · schema v5
+Generated 2026-12-19T11:07:06.860293+00:00 · schema v5
 
 > **DEGRADED RUN** — 0 failed, 0 stale. Check provenance before using these numbers.
 
@@ -20,9 +20,9 @@ Generated 2026-12-18T11:41:09.964917+00:00 · schema v5
 | Regime · STH-RP | — | FAILED (frozen_excluded) |
 | Valuation · MVRV Z | — | FAILED (frozen_excluded) |
 | Miners · Puell | — | FAILED (frozen_excluded) |
-| Sentiment · F&G | 10 | live |
-| Supply · ETH netflow 7d | 252,354 | live |
-| BTC dominance % | 53.80 | live |
+| Sentiment · F&G | 12 | live |
+| Supply · ETH netflow 7d | 155,820 | live |
+| BTC dominance % | 53.43 | live |
 
 Not automatable: ETF net flows (no public API), LTH supply (no free source found).
 
@@ -34,7 +34,7 @@ Not automatable: ETF net flows (no public API), LTH supply (no free source found
 | T | **0.4545** |
 | Coverage | 78.57% (floor 70%) |
 | Measurable | yes |
-| Reason | held - 7 of 14 minimum days in state |
+| Reason | held - 8 of 14 minimum days in state |
 
 Unsigned strategy update: this ladder does not govern. Pending: Sign the versioned strategy update: 25% ETH cap, four-state ladder; Confirm the six thresholds: 0.55/0.45 ETH, 0.70/0.60 ALT, 2 weeks, 70% floor; Confirm the ladder can never enter USDT on its own authority
 
@@ -50,23 +50,23 @@ Unsigned strategy update: this ladder does not govern. Pending: Sign the version
 
 | Signal | Dim | Tier | Value | Vote | Provenance |
 |---|---|---|---|---|---|
-| eth_btc_momentum | 1 | A | 5.35 | no | live |
-| btc_dominance | 1 | track | 53.8 | YES | live |
-| alt_dominance | 1 | track | 35.61 | YES | live |
+| eth_btc_momentum | 1 | A | 4.54 | no | live |
+| btc_dominance | 1 | track | 53.43 | YES | live |
+| alt_dominance | 1 | track | 35.77 | YES | live |
 | altseason_index | 1 | track | — | — | not automated |
 | mvrv_z_score | 2 | A | — | — | FAILED (frozen_excluded) |
 | nvt | 2 | A | — | — | FAILED (frozen_excluded) |
-| mvrv_ratio | 2 | track | 0.901 | — | live |
-| mayer_multiple | 2 | track | 0.6488 | — | live |
+| mvrv_ratio | 2 | track | 0.919 | — | live |
+| mayer_multiple | 2 | track | 0.6631 | — | live |
 | puell_multiple | 2 | track | — | — | FAILED (frozen_excluded) |
 | nupl | 2 | track | — | — | FAILED (frozen_excluded) |
-| lth_share | 9 | track | 0.713 | — | live |
+| lth_share | 9 | track | 0.712 | — | live |
 | peak_indicators | 4 | track | — | — | not automated |
-| fear_greed | 3 | track | 10 | no | live |
+| fear_greed | 3 | track | 12 | no | live |
 | social_volume | 3 | track | — | — | not automated |
 | eth_etf_flows | 5 | A | — | — | not automated |
-| stablecoin_supply_ratio | 6 | A | 3.753 | YES | live |
-| alt_funding_rates | 7 | A | -0.03 | no | live |
-| exchange_netflows | 9 | A | 252353.83 | no | live |
+| stablecoin_supply_ratio | 6 | A | 3.8518 | YES | live |
+| alt_funding_rates | 7 | A | 10.95 | no | live |
+| exchange_netflows | 9 | A | 155819.7 | no | live |
 | sopr | 9 | track | — | — | FAILED (frozen_excluded) |
 | sth_realized_price | 10 | A | — | — | FAILED (frozen_excluded) |
