@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T13:39:50.361405+00:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T13:02:02.843804+00:00",
   "schema_version": 5,
   "thresholds": {
     "fear_greed_above": 60,
@@ -17,56 +17,54 @@
   },
   "signals": {
     "eth_btc_momentum": {
-      "status": "carried_forward",
-      "code": 429,
-      "signal": 6.91,
-      "vote": null,
-      "fired_rotation_gate": null,
-      "carried_from": "2026-12-20",
-      "carried_age_days": 1,
-      "stale": true,
-      "note": "live fetch failed (carried_forward); reusing last good value from 2026-12-20 - not voting",
-      "frozen_streak": 1,
+      "signal": 6.31,
+      "eth_btc_start": 0.030394,
+      "eth_btc_now": 0.032311,
+      "window_days": 14,
+      "source": "coingecko (keyless)",
+      "vote": false,
+      "note": "vote fires above +10% over 14d",
+      "status": "ok",
+      "frozen_streak": 0,
       "dimension": 1,
       "dimension_name": "relative_momentum",
       "tier": "A"
     },
     "btc_dominance": {
-      "status": "carried_forward",
-      "code": 429,
-      "signal": 54.11,
-      "vote": null,
-      "fired_rotation_gate": null,
-      "carried_from": "2026-12-20",
-      "carried_age_days": 1,
-      "stale": true,
-      "note": "live fetch failed (carried_forward); reusing last good value from 2026-12-20 - not voting",
-      "frozen_streak": 1,
+      "signal": 54.2,
+      "btc_dominance_pct": 54.2,
+      "eth_dominance_pct": 10.67,
+      "btc_price_usd": 45189,
+      "eth_price_usd": 1464.15,
+      "eth_btc_ratio": 0.0324,
+      "source": "coingecko (keyless)",
+      "vote": false,
+      "fired_rotation_gate": false,
+      "status": "ok",
+      "frozen_streak": 0,
       "dimension": 1,
       "dimension_name": "relative_momentum",
       "tier": "track"
     },
     "alt_dominance": {
-      "status": "carried_forward",
-      "error": "dominance unavailable, cannot derive alt dominance",
-      "signal": 34.92,
-      "vote": null,
-      "fired_rotation_gate": null,
-      "carried_from": "2026-12-20",
-      "carried_age_days": 1,
-      "stale": true,
-      "note": "live fetch failed (dominance unavailable, cannot derive alt dominance); reusing last good value from 2026-12-20 - not voting",
-      "frozen_streak": 1,
+      "signal": 35.13,
+      "ref_30d": 31.84,
+      "change_pct": 3.29,
+      "source": "derived (btc + eth dominance, keyless)",
+      "vote": true,
+      "note": "votes when dominance outside the top 2 is rising over 30 days",
+      "status": "ok",
+      "frozen_streak": 0,
       "dimension": 1,
       "dimension_name": "relative_momentum",
       "tier": "track"
     },
     "altseason_index": {
-      "status": "http_error",
-      "code": 429,
+      "status": "needs_key",
       "signal": null,
       "vote": null,
-      "fired_rotation_gate": null,
+      "source": "coingecko",
+      "note": "90d window requires COINGECKO_API_KEY - the keyless tier returns 200 but omits the 90d field",
       "frozen_streak": 0,
       "dimension": 1,
       "dimension_name": "relative_momentum",
@@ -74,15 +72,15 @@
     },
     "mvrv_z_score": {
       "signal": null,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "metric": "mvrv_z_score",
       "source": "bgeometrics (keyless)",
       "vote": null,
       "status": "frozen_excluded",
       "source_age_days": 7,
       "stale": true,
-      "note": "frozen for 49 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
-      "frozen_streak": 49,
+      "note": "frozen for 50 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
+      "frozen_streak": 50,
       "excluded_from_composite": true,
       "dimension": 2,
       "dimension_name": "valuation",
@@ -90,24 +88,24 @@
     },
     "nvt": {
       "signal": null,
-      "avg_90d": 21.117,
-      "as_of": "2026-12-14",
+      "avg_90d": 21.007,
+      "as_of": "2026-12-15",
       "source": "bgeometrics (keyless)",
       "vote": null,
-      "note": "frozen for 99 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
+      "note": "frozen for 100 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
       "status": "frozen_excluded",
       "source_age_days": 7,
       "stale": true,
-      "frozen_streak": 99,
+      "frozen_streak": 100,
       "excluded_from_composite": true,
       "dimension": 2,
       "dimension_name": "valuation",
       "tier": "A"
     },
     "mvrv_ratio": {
-      "signal": 0.93,
+      "signal": 0.905,
       "metric": "mvrv_ratio",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "source": "coinmetrics (community, keyless)",
       "vote": null,
       "fired_rotation_gate": false,
@@ -120,8 +118,8 @@
       "tier": "track"
     },
     "mayer_multiple": {
-      "signal": 0.6743,
-      "as_of": "2026-12-20",
+      "signal": 0.6551,
+      "as_of": "2026-12-21",
       "source": "bgeometrics (keyless)",
       "vote": null,
       "status": "ok",
@@ -133,14 +131,14 @@
     },
     "puell_multiple": {
       "signal": null,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "bgeometrics (keyless)",
       "vote": null,
-      "note": "frozen for 100 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
+      "note": "frozen for 101 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
       "status": "frozen_excluded",
       "source_age_days": 7,
       "stale": true,
-      "frozen_streak": 100,
+      "frozen_streak": 101,
       "excluded_from_composite": true,
       "dimension": 2,
       "dimension_name": "valuation",
@@ -148,25 +146,25 @@
     },
     "nupl": {
       "signal": null,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "bgeometrics (keyless)",
       "vote": null,
-      "note": "frozen for 49 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
+      "note": "frozen for 50 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
       "status": "frozen_excluded",
       "source_age_days": 7,
       "stale": true,
-      "frozen_streak": 49,
+      "frozen_streak": 50,
       "excluded_from_composite": true,
       "dimension": 2,
       "dimension_name": "valuation",
       "tier": "track"
     },
     "lth_share": {
-      "signal": 0.709,
-      "change_30d": -0.081,
-      "ref_30d": 0.79,
-      "ref_date": "2026-11-20",
-      "as_of": "2026-12-20",
+      "signal": 0.708,
+      "change_30d": -0.08,
+      "ref_30d": 0.788,
+      "ref_date": "2026-11-21",
+      "as_of": "2026-12-21",
       "distributing": true,
       "boundary_days": 180,
       "canonical_lth_days": 155,
@@ -191,7 +189,7 @@
       "tier": "track"
     },
     "fear_greed": {
-      "signal": 14,
+      "signal": 12,
       "classification": "Extreme Fear",
       "source": "alternative.me",
       "vote": false,
@@ -223,11 +221,11 @@
       "tier": "A"
     },
     "stablecoin_supply_ratio": {
-      "signal": 3.9036,
-      "ref_value": 4.9897,
+      "signal": 3.7867,
+      "ref_value": 5.0775,
       "lookback_days": 30,
-      "as_of": "2026-12-20",
-      "change_pct": -21.77,
+      "as_of": "2026-12-21",
+      "change_pct": -25.42,
       "source": "bgeometrics (keyless)",
       "vote": true,
       "note": "votes when SSR is falling over the lookback window",
@@ -239,38 +237,38 @@
       "tier": "A"
     },
     "alt_funding_rates": {
-      "signal": 3.76,
-      "alt_avg_funding_apr_pct": 3.76,
-      "btc_funding_apr_pct": 3.03,
-      "alt_minus_btc_apr_pct": 0.73,
-      "previous_apr_pct": 8.82,
-      "previous_spread_pct": 8.36,
+      "signal": 2.74,
+      "alt_avg_funding_apr_pct": 2.74,
+      "btc_funding_apr_pct": 6.99,
+      "alt_minus_btc_apr_pct": -4.25,
+      "previous_apr_pct": 3.76,
+      "previous_spread_pct": 0.73,
       "rising": false,
       "per_symbol": {
         "ETHUSDT": {
-          "rate_pct": 0.00758,
+          "rate_pct": 0.000719,
           "settlements_per_day": 3,
-          "apr_pct": 8.3
+          "apr_pct": 0.79
         },
         "SOLUSDT": {
-          "rate_pct": 0.002249,
+          "rate_pct": -0.001138,
           "settlements_per_day": 3,
-          "apr_pct": 2.46
+          "apr_pct": -1.25
         },
         "XRPUSDT": {
-          "rate_pct": 0.000938,
+          "rate_pct": 0.000436,
           "settlements_per_day": 3,
-          "apr_pct": 1.03
+          "apr_pct": 0.48
         },
         "HYPEUSDT": {
-          "rate_pct": 0.002978,
+          "rate_pct": 0.01,
           "settlements_per_day": 3,
-          "apr_pct": 3.26
+          "apr_pct": 10.95
         },
         "BTCUSDT": {
-          "rate_pct": 0.002771,
+          "rate_pct": 0.006383,
           "settlements_per_day": 3,
-          "apr_pct": 3.03
+          "apr_pct": 6.99
         }
       },
       "reference_leg": "BTCUSDT",
@@ -289,18 +287,18 @@
       "tier": "A"
     },
     "exchange_netflows": {
-      "signal": 120612.54,
+      "signal": 108750.24,
       "btc": {
-        "as_of": "2026-12-20",
-        "held_native": 2385416.51,
-        "netflow_1d": 267.24,
-        "netflow_7d": -110322.45
+        "as_of": "2026-12-21",
+        "held_native": 2426066.78,
+        "netflow_1d": -76183.24,
+        "netflow_7d": -337295.95
       },
       "eth": {
-        "as_of": "2026-12-20",
-        "held_native": 15933255.61,
-        "netflow_1d": -20087.74,
-        "netflow_7d": 120612.54
+        "as_of": "2026-12-21",
+        "held_native": 15929385.7,
+        "netflow_1d": -3869.91,
+        "netflow_7d": 108750.24
       },
       "source": "coinmetrics (community, keyless)",
       "interpretation": "negative = net outflow from exchanges = accumulation",
@@ -314,14 +312,14 @@
     },
     "sopr": {
       "signal": null,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "bgeometrics (keyless)",
       "vote": null,
       "status": "frozen_excluded",
       "source_age_days": 7,
       "stale": true,
-      "note": "frozen for 49 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
-      "frozen_streak": 49,
+      "note": "frozen for 50 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
+      "frozen_streak": 50,
       "excluded_from_composite": true,
       "dimension": 9,
       "dimension_name": "supply_side",
@@ -329,15 +327,17 @@
     },
     "sth_realized_price": {
       "signal": null,
-      "as_of": "2026-12-14",
-      "btc_price_usd": null,
-      "vote": null,
+      "sth_realized_price_usd": 60635.35,
+      "btc_price_usd": 45189,
+      "premium_pct": -25.47,
+      "as_of": "2026-12-15",
       "source": "bgeometrics (keyless)",
+      "vote": null,
+      "note": "frozen for 101 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
       "status": "frozen_excluded",
-      "note": "frozen for 100 consecutive runs (limit 3) - EXCLUDED from the composite. An unverifiable value must not persist as an unchanged reading. Resolve the source or drop the dimension.",
       "source_age_days": 7,
       "stale": true,
-      "frozen_streak": 100,
+      "frozen_streak": 101,
       "excluded_from_composite": true,
       "dimension": 10,
       "dimension_name": "inflection",
@@ -345,19 +345,13 @@
     }
   },
   "health": {
-    "ok": 7,
-    "failed": 1,
-    "stale": 3,
-    "structurally_unavailable": 3,
+    "ok": 10,
+    "failed": 0,
+    "stale": 0,
+    "structurally_unavailable": 4,
     "frozen": 6,
-    "failed_signals": [
-      "altseason_index"
-    ],
-    "stale_signals": [
-      "eth_btc_momentum",
-      "btc_dominance",
-      "alt_dominance"
-    ],
+    "failed_signals": [],
+    "stale_signals": [],
     "frozen_excluded": [
       "mvrv_z_score",
       "nvt",
@@ -371,7 +365,7 @@
   },
   "gate_legacy": {
     "fired": 0,
-    "checkable_today": 4,
+    "checkable_today": 5,
     "fired_signals": [],
     "note": "only counts signals this run could verify - missing sources reduce the denominator, not the numerator"
   },
@@ -379,14 +373,13 @@
     "authoritative": true,
     "adopted_from": "2026-09-30",
     "fired": 1,
-    "checkable": 3,
+    "checkable": 4,
     "threshold": 5,
     "would_fire": false,
     "fired_signals": [
       "stablecoin_supply_ratio"
     ],
     "unavailable": [
-      "eth_btc_momentum",
       "mvrv_z_score",
       "nvt",
       "eth_etf_flows",
@@ -398,14 +391,14 @@
         "stablecoin_supply_ratio"
       ],
       "froth_fired": [],
-      "rotation_available": 3,
+      "rotation_available": 4,
       "froth_available": 0,
       "reading": "rotation-favourable only"
     },
     "effective_difficulty": {
       "threshold": 5,
-      "of_checkable": 3,
-      "pct_required": 166.7,
+      "of_checkable": 4,
+      "pct_required": 125.0,
       "note": "the old 4/7 gate was ~57% of a CORRELATED base; this is the same ratio on an independent base, which is stricter - see TIER_A_THRESHOLD for the open decision"
     },
     "note": "AUTHORITATIVE - this gate governs"
@@ -414,7 +407,7 @@
     "grade": "D",
     "label": "no actionable signal",
     "score": 0.8,
-    "possible_this_run": 2.8,
+    "possible_this_run": 3.8,
     "max_possible": 7.6,
     "rotation_score": 0.8,
     "froth_score": 0.0,
@@ -432,18 +425,18 @@
     "status": "SHADOW - unsigned strategy update, governs nothing",
     "state": "ETH",
     "previous_state": "ETH",
-    "days_held": 10,
-    "reason": "frozen - coverage 42.86% below the 70% floor",
+    "days_held": 11,
+    "reason": "held - 11 of 14 minimum days in state",
     "pending_decisions": [
       "Sign the versioned strategy update: 25% ETH cap, four-state ladder",
       "Confirm the six thresholds: 0.55/0.45 ETH, 0.70/0.60 ALT, 2 weeks, 70% floor",
       "Confirm the ladder can never enter USDT on its own authority"
     ],
-    "t": 0.3333,
-    "coverage": 0.4286,
+    "t": 0.2727,
+    "coverage": 0.7857,
     "coverage_floor": 0.7,
-    "measurable": false,
-    "measurable_weight": 3.0,
+    "measurable": true,
+    "measurable_weight": 5.5,
     "total_weight": 7.0,
     "basis": "dimension-capped (coverage and T share one basis)"
   },
@@ -481,9 +474,12 @@
         "signals": []
       },
       "rotation": {
-        "readable": 4,
+        "readable": 7,
         "total": 9,
         "signals": [
+          "eth_btc_momentum",
+          "btc_dominance",
+          "alt_dominance",
           "stablecoin_supply_ratio",
           "alt_funding_rates",
           "exchange_netflows",
